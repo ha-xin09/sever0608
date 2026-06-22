@@ -1,4 +1,3 @@
-# 초성 획수
 CHO_STROKES = {
     'ㄱ': 2, 'ㄲ': 4, 'ㄴ': 2, 'ㄷ': 3, 'ㄸ': 6,
     'ㄹ': 5, 'ㅁ': 4, 'ㅂ': 4, 'ㅃ': 8, 'ㅅ': 2,
@@ -6,7 +5,6 @@ CHO_STROKES = {
     'ㅋ': 3, 'ㅌ': 4, 'ㅍ': 4, 'ㅎ': 3
 }
 
-# 중성 획수
 JUNG_STROKES = {
     'ㅏ': 2, 'ㅐ': 3, 'ㅑ': 3, 'ㅒ': 4, 'ㅓ': 2,
     'ㅔ': 3, 'ㅕ': 3, 'ㅖ': 4, 'ㅗ': 2, 'ㅘ': 4,
@@ -15,7 +13,6 @@ JUNG_STROKES = {
     'ㅣ': 1
 }
 
-# 종성 획수
 JONG_STROKES = {
     '': 0,
     'ㄱ': 2, 'ㄲ': 4, 'ㄳ': 4, 'ㄴ': 2, 'ㄵ': 5,
@@ -32,7 +29,6 @@ JONG_LIST = list(JONG_STROKES.keys())
 
 
 def get_stroke(ch):
-    """한 글자의 획수 계산"""
     code = ord(ch) - ord('가')
 
     cho = code // 588
@@ -51,7 +47,6 @@ def get_stroke(ch):
 
 
 def make_sequence(name1, name2):
-    """이름을 번갈아 배치"""
     result = []
 
     max_len = max(len(name1), len(name2))
@@ -66,8 +61,6 @@ def make_sequence(name1, name2):
 
 
 def compatibility_score(numbers):
-    """궁합 점수 계산 과정 """
-
     result = []
 
     while len(numbers) > 2:
