@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/luck.css') }}">
+{% endblock %}
+{% block contents %}
+        <section class="luck-box">
+            <h2>오늘의 운세</h2>
+            
+            {% if text %}
+            <div class="fortune-display">
+                <p id="fortune-text">{{text}}</p>
+            </div>
+            {% endif %}
+            
+            <form action="{{url_for('luck')}}" method="POST" class="luck-form">
+                <div class="button-container">
+                    <input type="hidden" id="flag" name="flag" value="flag">
+                    <button type="submit" class="luck-button">운세 확인</button>
+                </div>
+            </form>
+        </section>
+    {% endblock %}

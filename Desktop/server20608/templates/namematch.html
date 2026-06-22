@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/namematch.css') }}">
+{% endblock %}
+{% block contents %}
+        <section class="match-box">
+            <h2>이름궁합</h2>
+            
+            <form action="{{ url_for('nmresult') }}" method="post" class="match-form">
+                <div class="input-group">
+                    <label for="name1">이름1</label>
+                    <input type="text" id="name1" name="name1" required autocomplete="off">
+                </div>
+                
+                <div class="input-group">
+                    <label for="name2">이름2</label>
+                    <input type="text" id="name2" name="name2" required autocomplete="off">
+                </div>
+                
+                <div class="button-container">
+                    <button type="submit" class="submit-button">확인</button>
+                </div>
+            </form>
+        </section>
+{% endblock %}

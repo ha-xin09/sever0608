@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>행운 연구소</title>
+    {% block css %}{% endblock %}
+</head>
+<body>
+    <main class="main-container">
+        <header class="top-nav">
+            <div class="header-orb">
+                <h1><a href="{{url_for('index')}}" style="text-decoration: none; color: #fff;">행운 연구소</a></h1>
+            </div>
+            {% if session.get('username') %}
+            <div class="header-orb">
+                <h1><a href="{{url_for('logout')}}" style="text-decoration: none; color: #fff;">로그아웃</a></h1>
+            </div>
+            {% else %}
+            <div class="header-orb">
+                <h1><a href="{{url_for('login')}}" style="text-decoration: none; color: #fff;">로그인</a></h1>
+            </div>
+            {% endif %}
+            </header>
+
+        {% block contents %}{% endblock %}
+        <footer class="bottom-graphics">
+            </footer>
+    </main>
+</body>
+</html>

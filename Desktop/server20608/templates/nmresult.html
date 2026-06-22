@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/nmresult.css') }}">
+{% endblock %}
+{% block contents %}
+        <section class="result-box">
+            <header class="result-header">
+                <p class="subtitle">재미로 보는 이름 궁합 테스트</p>
+                <h2><span>{{name1}}</span>님과 <span>{{name2}}</span>님의 이름 궁합은?</h2>
+            </header>
+            
+            <div class="analysis-container">
+                <div class="name-mix">
+                    <span class="char-1">{{name1[0]}}</span>
+                    <span class="char-2">{{name2[0]}}</span>
+                    <span class="char-1">{{name1[1]}}</span>
+                    <span class="char-2">{{name2[1]}}</span>
+                    <span class="char-1">{{name1[2]}}</span>
+                    <span class="char-2">{{name2[2]}}</span>
+                </div>
+
+                <div class="calculation-pyramid">
+                    <div class="row row-1">{{score[0][0]}} &nbsp; {{score[0][1]}} &nbsp; {{score[0][2]}} &nbsp; {{score[0][3]}} &nbsp; {{score[0][4]}}</div>
+                    <div class="row row-2">{{score[1][0]}} &nbsp; {{score[1][1]}} &nbsp; {{score[1][2]}} &nbsp; {{score[1][3]}}</div>
+                    <div class="row row-3">{{score[2][0]}} &nbsp; {{score[2][1]}} &nbsp; {{score[2][2]}}</div>
+                    <div class="row row-4">{{score[3][0]}} &nbsp; {{score[3][1]}}</div>
+                </div>
+
+                <div class="final-score-area">
+                    <div class="heart-shape">
+                        <span class="score-text">{{score[4]}}%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <footer class="button-container">
+                <a href="{{url_for('namematch')}}" type="button" class="action-button retry-btn">다시하기</a>
+            </footer>
+        </section>
+{% endblock %}
