@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>행운 연구소 - 오늘의 운세</title>
+    <link rel="stylesheet" href="luck.css">
+</head>
+<body>
+    <main class="main-container">
+        <!-- 상단 헤더 영역 -->
+        <header class="top-nav">
+            <div class="header-orb">
+                <a href="main.html" class="logo-link"><h1>행운 연구소</h1></a>
+            </div>
+        </header>
+
+        <!-- 중앙 오늘의 운세 박스 -->
+        <section class="luck-box">
+            <h2>오늘의 운세</h2>
+            
+            <!-- 운세 텍스트가 표시되는 회색 바 영역 -->
+            <div class="fortune-display">
+                <!-- 💡 Flask 연동할 때 이 자리에 {{ fortune_text }} 형태로 넣으시면 됩니다! -->
+                <p id="fortune-text">대충 개쩌는 응원 문구</p>
+            </div>
+            
+            <!-- 폼 형태로 구성하여 버튼 클릭 시 Flask 서버로 전송할 수 있게 세팅 -->
+            <form action="#" method="GET" class="luck-form">
+                <div class="button-container">
+                    <button type="submit" class="luck-button">운세 확인</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
