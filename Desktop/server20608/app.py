@@ -54,8 +54,7 @@ def nmresult():
 
 @app.route('/luck', methods=['GET','POST'])
 def luck():
-    flag = request.form.get('flag')
-    if flag:
+    if request.method == 'POST':
         text = random.choice(LUCK)
         return render_template('luck.html', text=text)
 

@@ -14,7 +14,6 @@ body, html {
     position: relative;
     width: 100%;
     height: 100vh;
-    /* css 폴더 기준 한 단계 나가서 assets 폴더의 image_0.png를 불러옵니다 */
     background-image: url('/static/img/image_0.png'); 
     background-size: cover;
     background-position: center;
@@ -24,7 +23,6 @@ body, html {
     align-items: center;
 }
 
-/* 상단 로고 영역 */
 .top-nav {
     position: absolute;
     top: 40px;
@@ -44,13 +42,12 @@ body, html {
     width: 150px;
 }
 
-/* 중앙 반투명 로그인 박스 */
 .login-box {
-    background-color: rgba(255, 255, 255, 0.85); /* 흰색 반투명 박스 */
-    width: 550px;                                 /* 이미지 비율에 맞춘 넉넉한 너비 */
+    background-color: rgba(255, 255, 255, 0.85); 
+    width: 550px;                              
     padding: 40px 50px;
-    border-radius: 8px;                           /* 부드러운 직각 처리를 위한 약간의 라운딩 */
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);    /* 부드러운 그림자 효과 */
+    border-radius: 8px;                         
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);   
 }
 
 .login-box h2 {
@@ -60,7 +57,6 @@ body, html {
     margin-bottom: 30px;
 }
 
-/* 입력 폼 구조 */
 .login-form {
     display: flex;
     flex-direction: column;
@@ -78,9 +74,8 @@ body, html {
     color: #000;
 }
 
-/* 회색 입력창 스타일 */
 .input-group input {
-    background-color: #9e9e9e; /* 디자인 속 회색 톤 */
+    background-color: #9e9e9e;
     border: none;
     height: 50px;
     padding: 0 15px;
@@ -90,21 +85,19 @@ body, html {
     width: 100%;
 }
 
-/* 입력창 포커스 시 효과 */
+
 .input-group input:focus {
     background-color: #888888;
 }
 
-/* 로그인 버튼 컨테이너 (오른쪽 정렬) */
 .button-container {
     display: flex;
     justify-content: flex-end;
     margin-top: 10px;
 }
 
-/* 로그인 버튼 스타일 */
 .login-button {
-    background-color: #555555; /* 어두운 회색 버튼 */
+    background-color: #555555; 
     color: white;
     border: none;
     padding: 12px 35px;
@@ -123,9 +116,9 @@ body, html {
 }
 
 .header-orb {
-    pointer-events: auto; /* 텍스트는 클릭 가능하도록 설정 */
+    pointer-events: auto; 
     position: relative;
-    width: 150px; /* image_0.png의 고리 크기에 맞춰 조정 */
+    width: 150px; 
     text-align: center;
 }
 
@@ -133,18 +126,18 @@ body, html {
     color: white;
     font-size: 1.4rem;
     font-weight: normal;
-    background-color: rgba(255, 255, 255, 0.1); /* 텍스트 가독성을 위해 약간의 투명 배경 (선택 사항) */
+    background-color: rgba(255, 255, 255, 0.1); 
     padding: 10px 20px;
-    border-radius: 50%; /* 고리 모양과 일치하도록 */
+    border-radius: 50%; 
 }
 
 .top-nav {
     position: absolute;
-    top: 40px; /* 적절한 상단 여백 */
+    top: 40px; 
     left: 5%;
     right: 5%;
     display: flex;
-    justify-content: flex-start; /* 왼쪽 정렬 */
+    justify-content: flex-start; 
     width: 90%;
-    pointer-events: none; /* 배경 그래픽 클릭 방지 */
+    pointer-events: none; 
 }

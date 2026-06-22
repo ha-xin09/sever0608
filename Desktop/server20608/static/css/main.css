@@ -6,15 +6,15 @@
 
 body, html {
     height: 100%;
-    font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif; /* 한국어 고딕체 선호 */
-    overflow: hidden; /* 스크롤바 방지 */
+    font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif; 
+    overflow: hidden;
 }
 
 .main-container {
     position: relative;
     width: 100%;
     height: 100vh;
-    background-image: url('/static/img/image_0.png'); /* 베이스 이미지 사용 */
+    background-image: url('/static/img/image_0.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -23,23 +23,21 @@ body, html {
     align-items: center;
 }
 
-/* 상단 내비게이션 영역 배치 */
 .top-nav {
     position: absolute;
-    top: 40px; /* 적절한 상단 여백 */
+    top: 40px; 
     left: 5%;
     right: 5%;
     display: flex;
-    justify-content: flex-start; /* 왼쪽 정렬 */
+    justify-content: flex-start; 
     width: 90%;
-    pointer-events: none; /* 배경 그래픽 클릭 방지 */
+    pointer-events: none; 
 }
 
-/* 왼쪽 상단 궤도 고리 내 텍스트 스타일 */
 .header-orb {
-    pointer-events: auto; /* 텍스트는 클릭 가능하도록 설정 */
+    pointer-events: auto; 
     position: relative;
-    width: 150px; /* image_0.png의 고리 크기에 맞춰 조정 */
+    width: 150px; 
     text-align: center;
 }
 
@@ -47,43 +45,39 @@ body, html {
     color: white;
     font-size: 1.4rem;
     font-weight: normal;
-    background-color: rgba(255, 255, 255, 0.1); /* 텍스트 가독성을 위해 약간의 투명 배경 (선택 사항) */
+    background-color: rgba(255, 255, 255, 0.1); 
     padding: 10px 20px;
-    border-radius: 50%; /* 고리 모양과 일치하도록 */
+    border-radius: 50%; 
 }
 
-/* 중앙 콘텐츠 배치 */
 .center-content {
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    width: 80%; /* 중앙 고리 너비와 유사하게 */
-    /* 'HELLO WORLD' 고리가 배경에 이미 있으므로, 그 아래에 배치 */
-    margin-top: 150px; /* image_0.png의 'HELLO WORLD' 고리 아래로 밀기 */
+    width: 80%; 
+    margin-top: 150px; 
 }
 
-/* 환영 텍스트 스타일 */
 .welcome-text {
     font-size: 1.3rem;
     color: white;
-    margin-bottom: 40px; /* 버튼과의 간격 */
-    text-shadow: 1px 1px 2px rgba(0,0,0,0.5); /* 가독성 향상 */
+    margin-bottom: 40px; 
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5); 
 }
 
-/* 버튼 그룹 배치 */
+
 .button-group {
     display: flex;
-    gap: 30px; /* 버튼 사이 간격 */
+    gap: 30px; 
 }
 
-/* 둥근 버튼 스타일 */
 .cta-button {
-    background-color: #222; /* 어두운 회색/검정 */
+    background-color: #222; 
     color: white;
     border: none;
     padding: 15px 30px;
-    border-radius: 30px; /* 둥근 테두리 */
+    border-radius: 30px; 
     cursor: pointer;
     font-size: 1.1rem;
     font-weight: bold;
@@ -91,14 +85,13 @@ body, html {
 }
 
 .cta-button:hover {
-    background-color: #333; /* 호버 시 약간 밝아짐 */
+    background-color: #333; 
 }
 
 .cta-button:active {
-    transform: scale(0.98); /* 클릭 시 살짝 눌림 효과 */
+    transform: scale(0.98); 
 }
 
-/* 하단 그래픽 영역 배치 (CSS로 추가 배치 불필요) */
 .bottom-graphics {
     position: absolute;
     bottom: 40px;

@@ -7,24 +7,23 @@
 body, html {
     height: 100%;
     font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif;
-    overflow-y: auto; /* 결과 창 내용이 길어질 경우를 대비해 스크롤 허용 */
+    overflow-y: auto; 
 }
 
 .main-container {
     position: relative;
     width: 100%;
     min-height: 100vh;
-    background-image: url('/static/img/image_1.png'); /* 배경으로 image_1.png 지정 */
+    background-image: url('/static/img/image_1.png'); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 80px 20px; /* 상하단 여백 */
+    padding: 80px 20px; 
 }
 
-/* 상단 로고 영역 */
 .top-nav {
     position: absolute;
     top: 40px;
@@ -44,9 +43,8 @@ body, html {
     width: 150px;
 }
 
-/* 중앙 결과 박스 스타일 (기존 일관성 유지) */
 .result-box {
-    background-color: rgba(255, 255, 255, 0.88); /* 기존보다 가독성을 위해 흰색 비중 살짝 업 */
+    background-color: rgba(255, 255, 255, 0.88); 
     width: 580px;
     padding: 45px 40px;
     border-radius: 12px;
@@ -54,7 +52,6 @@ body, html {
     text-align: center;
 }
 
-/* 상단 타이틀 텍스트 */
 .result-header {
     margin-bottom: 35px;
     border-bottom: 1px dashed #bbb;
@@ -80,7 +77,6 @@ body, html {
     padding-bottom: 2px;
 }
 
-/* 콘텐츠 핵심 컨테이너 */
 .analysis-container {
     display: flex;
     flex-direction: column;
@@ -88,7 +84,6 @@ body, html {
     margin-bottom: 35px;
 }
 
-/* 1단계: 글자 섞기 영역 스타일 */
 .name-mix {
     display: flex;
     gap: 15px;
@@ -105,17 +100,15 @@ body, html {
     align-items: center;
 }
 
-/* 예시 원본의 텍스트 색상 구분을 모던한 차이로 변경 */
 .char-1 { color: #222; }
 .char-2 { color: #555; font-weight: 500; }
 
-/* 2단계: 피라미드 연산 레이아웃 */
 .calculation-pyramid {
     display: flex;
     flex-direction: column;
     gap: 12px;
     font-size: 1.25rem;
-    font-family: monospace; /* 숫자 간 일정한 간격을 위해 고정폭 글꼴 사용 */
+    font-family: monospace; 
     color: #444;
     letter-spacing: 4px;
     margin-bottom: 30px;
@@ -129,7 +122,6 @@ body, html {
     justify-content: center;
 }
 
-/* 3단계: 깔끔한 모던 하트 스코어 */
 .final-score-area {
     margin-top: 10px;
 }
@@ -138,7 +130,7 @@ body, html {
     position: relative;
     width: 100px;
     height: 90px;
-    background: #444; /* 무채색 컨셉에 어울리는 차분한 하트 색상 */
+    background: #444;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -160,7 +152,6 @@ body, html {
 .heart-shape::before { top: -50px; left: 0; }
 .heart-shape::after { left: 50px; top: 0; }
 
-/* 하트 내부의 점수 텍스트 회전 보정 */
 .score-text {
     position: absolute;
     transform: rotate(45deg);
@@ -170,14 +161,12 @@ body, html {
     z-index: 10;
 }
 
-/* 하트 두근거리는 애니메이션 */
 @keyframes pulse {
     0% { transform: rotate(-45deg) scale(1); }
     50% { transform: rotate(-45deg) scale(1.06); }
     100% { transform: rotate(-45deg) scale(1); }
 }
 
-/* 하단 버튼 인터페이스 */
 .button-container {
     display: flex;
     justify-content: center;
@@ -213,9 +202,9 @@ body, html {
 }
 
 .header-orb {
-    pointer-events: auto; /* 텍스트는 클릭 가능하도록 설정 */
+    pointer-events: auto;
     position: relative;
-    width: 150px; /* image_0.png의 고리 크기에 맞춰 조정 */
+    width: 150px; 
     text-align: center;
 }
 
@@ -223,18 +212,18 @@ body, html {
     color: white;
     font-size: 1.4rem;
     font-weight: normal;
-    background-color: rgba(255, 255, 255, 0.1); /* 텍스트 가독성을 위해 약간의 투명 배경 (선택 사항) */
+    background-color: rgba(255, 255, 255, 0.1); 
     padding: 10px 20px;
-    border-radius: 50%; /* 고리 모양과 일치하도록 */
+    border-radius: 50%; 
 }
 
 .top-nav {
     position: absolute;
-    top: 40px; /* 적절한 상단 여백 */
+    top: 40px;
     left: 5%;
     right: 5%;
     display: flex;
-    justify-content: flex-start; /* 왼쪽 정렬 */
+    justify-content: flex-start; 
     width: 90%;
-    pointer-events: none; /* 배경 그래픽 클릭 방지 */
+    pointer-events: none; 
 }
